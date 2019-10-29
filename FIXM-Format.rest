@@ -1,0 +1,57 @@
+Base XML File
+========
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns5:MessageCollection xmlns:ns2="http://www.fixm.aero/base/3.0"
+                       xmlns:ns3="http://www.fixm.aero/foundation/3.0"
+                       xmlns:ns4="http://www.fixm.aero/flight/3.0" 
+                       xmlns:ns5="http://www.faa.aero/nas/3.0">
+    <message xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns5:FlightMessageType">...</message>
+    <message xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns5:FlightMessageType">...</message>
+    <message xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns5:FlightMessageType">...</message>
+    <message xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns5:FlightMessageType">...</message>
+    ...
+</ns5:MessageCollection>
+```
+
+The XML file that is received contains a list of `<message>` elements.
+
+<message> Elements
+------------------
+```xml
+<message xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ns5:FlightMessageType">
+    <flight/>
+</message>
+```
+
+Each ``<message>`` element contains two attributes -- ``xlmns:xsi`` and ``xsi:type``, for XML Schema purposes.
+
+Within each ``<message>`` element is a single ``<flight>`` element.
+
+
+<flight> Elements
+------------------
+
+```xml
+<flight xsi:type="ns5:NasFlightType" centre="ZLA" source="TH" system="ATL" timestamp="2019-10-26T17:19:06.526Z">
+    <arrival/>
+    <controllingUnit/>
+    <departure/>
+    <enRoute/>
+    <flightIdentification/>
+    <flightStatus/>
+    <gufi/>
+    <supplementalData/>
+    <assignedAltitude/>
+    <flightPlan/>
+</flight>
+```
+
+Each ``<flight>`` element contains the following attributes:
+
+- ``xsi:type`` XML Schema purposes
+- ``centre`` Test
+- ``source`` Test
+- ``system`` Test
+- ``timestamp`` Test
