@@ -1,0 +1,13 @@
+* Massaging the data before putting into the database is probably too much work for now. 
+    * Out-of-scope it and kick the bucket down the road
+    * Working with the XML Schema is a bit too fragile
+    * For now, we will put the data into InfluxDB close to the raw FIXM format
+    * In the future we can provide a transfer layer for retrieving this information in a pretty way
+
+* Immediate focus
+    * Get all desired message types written to the database
+    * For now don't worry about de-duplication/making objects for static data (such as airport tables)
+
+* Tasks
+    * Create XML->Influx datatype transfer layer
+    * Create an example script of getting the data back out of database
